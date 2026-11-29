@@ -1,0 +1,13 @@
+Зачётка: M265194
+Хост: mephi-2026.domain.local
+
+Сделано:
+- RED OS 8, сеть DHCP, ping 8.8.8.8 -> ping.out
+- обновление и установка nginx, libcap-ng-utils; tcpdump через rpm из /tmp
+- второй диск, метка MEPHI_WEB, автомонт в /mephi-web
+- nginx в автозапуске, логи в journalctl.out
+- /data/mephi-2026: user1-3 RW, curators R, остальные без доступа
+- tcpdump через capabilities для user1
+- SELinux Enforcing, сайт из /mephi-web
+- кураторам запрещён локальный вход, пароли: minlen 12, смена раз в 90 дней
+- проверка: curl http://localhost/

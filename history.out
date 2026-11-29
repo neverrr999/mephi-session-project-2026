@@ -1,0 +1,17 @@
+    1  clear; id user1; grep -E '^(user1|students)' /etc/passwd /etc/group /etc/shadow; chage -l user1; ls -la ~; tail -n 40 ~/.bash_history
+    2  clear; find / -xdev -type f -perm -4000 -exec ls -l {} \; 2>/dev/null | tee ~/suid_files.out; wc -l ~/suid_files.out
+    3  clear; ps -eo pid,ruid,euid,ruser,euser,tty,cmd | awk 'NR==1 || ($3==0 && $2>=1000 && $2<65534)' | tee ~/processes.out
+    4  clear; cp /usr/bin/cat /home/user1/cat; chown root:root /home/user1/cat; chmod 4755 /home/user1/cat; ls -l /home/user1/cat; su - user1 -c 'cat /etc/shadow | head -n 3'; su - user1 -c '/home/user1/cat /etc/shadow | head -n 3'
+    5  clear; cp /usr/bin/chown /home/user1/chown; setcap cap_chown+ep /home/user1/chown; getcap /home/user1/chown; su - user1 -c 'touch ~/testfile; chown root:root ~/testfile; ls -l ~/testfile'; su - user1 -c '/home/user1/chown root:root ~/testfile; ls -l ~/testfile'
+    6  clear; cp /etc/sudoers /root/sudoers.bak; echo 'user1   ALL=(root) /usr/bin/date, /usr/bin/timedatectl' >> /etc/sudoers; visudo -c; tail -n 3 /etc/sudoers; sudo -l -U user1
+    7  clear; mkdir -p ~/hw; stat /home/user1 > ~/stat.out; stat /home/user1/cat >> ~/stat.out; stat /home/user1/chown >> ~/stat.out; getcap /home/user1/chown > ~/getcap.out; cp /etc/passwd /etc/shadow /etc/group /etc/sudoers ~/stat.out ~/getcap.out ~/suid_files.out ~/processes.out ~/hw/; cp /home/user1234/.bash_history ~/hw/history_user1234.out 2>/dev/null; ls -l ~/hw; cat ~/getcap.out
+    8  clear; whoami; hostname; date; echo "Номер зачётки: M265194"
+    9  clear; history > ~/history.out; cp ~/history.out ~/hw/; cp /home/user1234/mephi-screenshot.png ~/hw/; rm -rf /home/user1234/mephi-linux-security-2026; cp -r ~/hw /home/user1234/mephi-linux-security-2026; chown -R user1234:user1234 /home/user1234/mephi-linux-security-2026; ls -l /home/user1234/mephi-linux-security-2026; wc -l ~/history.out
+sudo groupadd students
+sudo useradd -m -s /bin/bash -u 1234 -G students user1
+sudo passwd user1
+sudo chage -M 90 user1
+id user1
+sudo find / -perm -4000 -type f 2>/dev/null | tee ~/suid_files.out
+id ; hostname; hostnamectl; systemctl get-default; lsblk; id user1 user2 user3 curator1 curator2; getenforce; cat /etc/redos-release
+sudo -i

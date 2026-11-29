@@ -1,0 +1,12 @@
+Hello from Student: M265194
+
+HTTP/1.1 200 OK
+Server: nginx/1.30.7
+Date: Sat, 28 Nov 2026 23:59:58 GMT
+Content-Type: text/html
+Content-Length: 28
+Last-Modified: Sat, 28 Nov 2026 23:59:32 GMT
+Connection: keep-alive
+ETag: "6b0b6ae4-1c"
+Accept-Ranges: bytes
+

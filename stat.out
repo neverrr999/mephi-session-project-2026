@@ -1,0 +1,59 @@
+=== /data/mephi-2026 ===
+  Файл: /data/mephi-2026
+  Размер: 4096      	Блоков: 16         Блок В/В: 4096   каталог
+Устройство: 8/4	Инода: 2097155     Ссылки: 2
+Доступ: (2770/drwxrws---)  Uid: (    0/    root)   Gid: ( 4445/developers)
+Контекст: unconfined_u:object_r:default_t:s0
+Доступ:        2026-11-29 02:23:17.663339877 +0300
+Модифицирован: 2026-11-29 02:23:17.653340461 +0300
+Изменён:       2026-11-29 02:23:17.653340461 +0300
+Создан:        2026-11-29 02:23:17.289361733 +0300
+# file: /data/mephi-2026
+# owner: root
+# group: developers
+# flags: -s-
+user::rwx
+user:curator1:r-x
+user:curator2:r-x
+user:user1:rwx
+user:user2:rwx
+user:user3:rwx
+group::rwx
+group:curators:r-x
+group:developers:rwx
+mask::rwx
+other::---
+default:user::rwx
+default:user:curator1:r-x
+default:user:curator2:r-x
+default:user:user1:rwx
+default:user:user2:rwx
+default:user:user3:rwx
+default:group::rwx
+default:group:curators:r-x
+default:group:developers:rwx
+default:mask::rwx
+default:other::---
+
+=== /mephi-web ===
+  Файл: /mephi-web
+  Размер: 4096      	Блоков: 8          Блок В/В: 4096   каталог
+Устройство: 8/17	Инода: 2           Ссылки: 3
+Доступ: (0755/drwxr-xr-x)  Uid: (    0/    root)   Gid: (    0/    root)
+Контекст: system_u:object_r:httpd_sys_content_t:s0
+Доступ:        2026-11-29 02:29:46.831436420 +0300
+Модифицирован: 2026-11-29 02:29:43.274600269 +0300
+Изменён:       2026-11-29 02:29:46.827436604 +0300
+Создан:        2026-11-29 02:23:13.000000000 +0300
+drwxr-xr-x. 3 root root system_u:object_r:httpd_sys_content_t:s0     4096 ноя 29 02:29 /mephi-web
+-rw-r--r--. 1 root root unconfined_u:object_r:httpd_sys_content_t:s0   29 ноя 29 02:29 /mephi-web/index.html
+=== /sbin/tcpdump ===
+  Файл: /sbin/tcpdump
+  Размер: 1299064   	Блоков: 2552       Блок В/В: 4096   обычный файл
+Устройство: 8/4	Инода: 793453      Ссылки: 1
+Доступ: (0755/-rwxr-xr-x)  Uid: (    0/    root)   Gid: (    0/    root)
+Контекст: system_u:object_r:netutils_exec_t:s0
+Доступ:        2026-11-29 02:23:40.062053272 +0300
+Модифицирован: 2025-07-30 13:29:48.000000000 +0300
+Изменён:       2026-11-29 02:23:38.548119282 +0300
+Создан:        2026-11-29 02:23:37.706168488 +0300

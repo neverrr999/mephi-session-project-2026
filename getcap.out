@@ -1,0 +1,2 @@
+/sbin/tcpdump cap_net_admin,cap_net_raw=eip
+-rwxr-xr-x. 1 root root 1299064 июл 30  2025 /sbin/tcpdump
